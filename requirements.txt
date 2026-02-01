@@ -1,0 +1,6 @@
+pandas==2.3.3
+scikit-learn==1.8.0
+matplotlib==3.10.8
+numpy==2.4.1
+plotly==6.5.2
+ipython==9.9.0
